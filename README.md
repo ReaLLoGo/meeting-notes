@@ -68,7 +68,7 @@ Everything except the core pipeline is optional. `install.sh` asks which parts y
 ## Quick start
 
 ```zsh
-git clone https://github.com/FBIMoe/meeting-notes.git ~/meeting-notes
+git clone https://github.com/ReaLLoGo/meeting-notes.git ~/meeting-notes
 cd ~/meeting-notes
 ./install.sh                  # checks your tools, writes ~/.meeting-notes/, asks about each optional part
 ```
